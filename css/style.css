@@ -1,0 +1,104 @@
+/* ===========================
+   MotoTour Companion v0.1
+   =========================== */
+
+body{
+
+    margin:0;
+
+    background:#101010;
+
+    color:white;
+
+    font-family:Arial, Helvetica, sans-serif;
+
+}
+
+h1{
+
+    color:#d00000;
+
+    text-align:center;
+
+    margin-top:40px;
+
+    font-size:52px;
+
+}
+
+h2{
+
+    text-align:center;
+
+    color:#dddddd;
+
+}
+
+p{
+
+    text-align:center;
+
+    font-size:22px;
+
+}
+button{
+    display:block;
+    margin:30px auto;
+    padding:18px 28px;
+    font-size:20px;
+    font-weight:bold;
+    color:white;
+    background:#d00000;
+    border:none;
+    border-radius:14px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#ff2020;
+}
+/* ----- Card ----- */
+
+.card{
+
+    background:#1d1d1d;
+
+    border-radius:18px;
+
+    padding:20px;
+
+    margin:25px auto;
+
+    max-width:700px;
+
+    box-shadow:0px 0px 18px rgba(0,0,0,.5);
+
+}
+
+.card h3{
+
+    color:#ff4040;
+
+    margin-top:0;
+
+} /* ----- Layout principale ----- */
+
+main{
+
+    max-width:900px;
+
+    margin:auto;
+
+    padding:20px;
+
+}
+
+header{
+
+    text-align:center;
+
+    margin-top:30px;
+
+    margin-bottom:30px;
+
+}
